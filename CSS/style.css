@@ -168,7 +168,7 @@ img {
     background-color: var(--black);
 
     /* Full Background Profile Photo */
-    background-image: url('Images/profile.jpg');
+    background-image: url('profile.jpg');
 
     background-size: cover;
     background-position: center 25%;
