@@ -27,15 +27,15 @@ I am learning programming and web development.
 ## Project Structure
 
 MAHESH-DEVELOPER/
-│
-├── index.html
-├── css/
-│   └── style.css
-├── js/
-│   └── script.js
-├── images/
-│   └── profile.png
-└── README.md
+
+         index.html
+    css/
+         style.css
+    js/
+         script.js
+    images/
+         profile.png
+         README.md
 
 ## Features
 
