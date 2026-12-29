@@ -51,9 +51,9 @@ Currently under development.
 
 ## Connect With Me
 
-- GitHub: YOUR_GITHUB_LINK
-- LinkedIn: YOUR_LINKEDIN_LINK
-- Email: YOUR_EMAIL_ADDRESS
+- GitHub: https://github.com/maheshdeveloper2026-bit/MAHESH-DEVELOPER
+- LinkedIn: https://www.linkedin.com/in/mahesh-parmar-365280458
+- Email: maheshdeveloper2026@gmail.com
 
 ---
 
